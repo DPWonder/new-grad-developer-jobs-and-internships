@@ -2,7 +2,7 @@
 
 Developer roles for students and new graduates, posted in the last 7 days and read from employers' own career pages. From [RoleWeek](https://roleweek.com/?utm_source=github), a free board of developer roles in the US and Canada posted in the last 7 days, checked daily.
 
-**Updated Dec 6, 2026** (Pacific time): 224 entry-level roles at 170 employers and 238 internships at 160 employers.
+**Updated Dec 7, 2026** (Pacific time): 194 entry-level roles at 147 employers and 204 internships at 139 employers.
 
 - [Entry-level developer jobs](#entry-level-developer-jobs)
 - [Developer internships](#developer-internships)
@@ -15,11 +15,17 @@ Each **View** link opens the role's page on RoleWeek, which has the employer's A
 
 ## Entry-level developer jobs
 
-224 entry-level roles at 170 employers, newest first. [The same list on RoleWeek](https://roleweek.com/entry-level/?utm_source=github).
+194 entry-level roles at 147 employers, newest first. [The same list on RoleWeek](https://roleweek.com/entry-level/?utm_source=github).
 
 | Employer | Role | Location | Posted | Link |
 | --- | --- | --- | --- | --- |
+| Vals AI | Platform Engineer (Early Career) | San Francisco | Dec 7 | [View](https://roleweek.com/job/platform-engineer-early-career-vals-ai-san-francisco-bay-area-4a36196c/?utm_source=github) |
+| Shield AI | Engineer I, Software Integration - New Grad | Arlington, San Diego | Dec 6 | [View](https://roleweek.com/job/engineer-i-software-integration-new-grad-shield-ai-washington-dc-f6cf7d8a/?utm_source=github) |
+| U.S. Bank | Mainframe Software Engineer Apprentice | Hopkins, Saint Paul | Dec 6 | [View](https://roleweek.com/job/mainframe-software-engineer-apprentice-u-s-bank-minneapolis-f301edf6/?utm_source=github) |
+| Hewlett Packard Enterprise | Cloud Software Developer | Sunnyvale, CA | Dec 6 | [View](https://roleweek.com/job/cloud-software-developer-hewlett-packard-enterprise-san-francisco-bay-area-0075aad6/?utm_source=github) |
 | Iridium Satellite | Operations Engineer I | Leesburg, VA | Dec 5 | [View](https://roleweek.com/job/operations-engineer-i-iridium-satellite-washington-dc-14c62c65/?utm_source=github) |
+| Invesco | Associate Quant Developer-Fixed Income (Downer Grove, IL) | Downers Grove, IL | Dec 5 | [View](https://roleweek.com/job/associate-quant-developer-fixed-income-downer-grove-il-invesco-chicago-800d1006/?utm_source=github) |
+| Booz Allen | Cybersecurity Test Engineer, Junior | Rome, NY | Dec 5 | [View](https://roleweek.com/job/cybersecurity-test-engineer-junior-booz-allen-elsewhere-63daed51/?utm_source=github) |
 | BerryDunn | Junior Salesforce Administrator | US (remote) | Dec 5 | [View](https://roleweek.com/job/junior-salesforce-administrator-berrydunn-remote-a388226c/?utm_source=github) |
 | Digital Cloak | System Administrator I (SkillBridge) | Stafford, VA | Dec 5 | [View](https://roleweek.com/job/system-administrator-i-skillbridge-digital-cloak-washington-dc-cdc28c34/?utm_source=github) |
 | RS&H Talent Acquisition | Design & Technical Integration Engineering Associate | Dallas, TX | Dec 5 | [View](https://roleweek.com/job/design-and-technical-integration-engineering-associate-rs-and-h-talent-acquisition-dallas-fort-worth-e69ee73e/?utm_source=github) |
@@ -144,7 +150,6 @@ Each **View** link opens the role's page on RoleWeek, which has the employer's A
 | City of Gainesville | ICAC Computer Forensic Examiner | Gainesville, FL | Dec 2 | [View](https://roleweek.com/job/icac-computer-forensic-examiner-city-of-gainesville-elsewhere-19bd9815/?utm_source=github) |
 | Kairos Power | Platform Automation and Infrastructure Engineer | Alameda, CA (remote) | Dec 2 | [View](https://roleweek.com/job/platform-automation-and-infrastructure-engineer-kairos-power-san-francisco-bay-area-a0a568fb/?utm_source=github) |
 | BWXT | Software Developer | Erwin, TN | Dec 2 | [View](https://roleweek.com/job/software-developer-bwxt-elsewhere-e27b93f9/?utm_source=github) |
-| RTX | Software Engineer I | Sterling, VA | Dec 2 | [View](https://roleweek.com/job/software-engineer-i-onsite-rtx-elsewhere-f794c3ce/?utm_source=github) |
 | General Dynamics Mission Systems | Software Engineer – Entry Level | Huntsville, AL | Dec 2 | [View](https://roleweek.com/job/software-engineer-entry-level-general-dynamics-mission-systems-huntsville-75517448/?utm_source=github) |
 | Amazon | IT Support Engineer I, Ops Tech Solutions (OTS) | North Andover, Tallahassee | Dec 2 | [View](https://roleweek.com/job/it-support-engineer-i-ops-tech-solutions-ots-amazon-elsewhere-0621440d/?utm_source=github) |
 | TekSynap | Cyber Security Operations Junior Analyst | Kirtland, NM | Dec 2 | [View](https://roleweek.com/job/cyber-security-operations-junior-analyst-teksynap-elsewhere-5787d35e/?utm_source=github) |
@@ -152,12 +157,13 @@ Each **View** link opens the role's page on RoleWeek, which has the employer's A
 | AI2IO | Associate Governance, Risk, and Compliance (GRC) Analyst | US (remote) | Dec 2 | [View](https://roleweek.com/job/associate-governance-risk-and-compliance-grc-analyst-ai2io-remote-9806b91a/?utm_source=github) |
 | QTS | Enterprise IT Engineer - OSC | Suwanee, GA | Dec 2 | [View](https://roleweek.com/job/enterprise-it-engineer-osc-qts-atlanta-c919c344/?utm_source=github) |
 | McLeod Health | Epic Security Analyst (EPIC Certification) - It Applications Integration | South Carolina | Dec 2 | [View](https://roleweek.com/job/epic-security-analyst-epic-certification-it-applications-mcleod-health-elsewhere-7410ca55/?utm_source=github) |
-| Kairos Power | Software Engineer, Modeling and Simulation | Alameda, CA (remote) | Dec 2 | [View](https://roleweek.com/job/software-engineer-modeling-and-simulation-kairos-power-san-francisco-bay-area-3b354c3c/?utm_source=github) |
 | Ally Logistics | IT & Security Analyst | Grand Rapids, MI | Dec 2 | [View](https://roleweek.com/job/it-and-security-analyst-ally-logistics-elsewhere-6710379e/?utm_source=github) |
+| Kairos Power | Software Engineer, Modeling and Simulation | Alameda, CA (remote) | Dec 2 | [View](https://roleweek.com/job/software-engineer-modeling-and-simulation-kairos-power-san-francisco-bay-area-3b354c3c/?utm_source=github) |
 | Mass General Brigham | Network Technician | Boston, MA | Dec 2 | [View](https://roleweek.com/job/network-technician-mass-general-brigham-boston-3c9efd41/?utm_source=github) |
+| Motorola Solutions | Security Operations Center (SOC) Analyst I | San Antonio, TX | Dec 2 | [View](https://roleweek.com/job/security-operations-center-soc-analyst-i-motorola-solutions-elsewhere-3d479d1c/?utm_source=github) |
 | Long View Systems | SOC Analyst, Junior | Calgary | Dec 2 | [View](https://roleweek.com/job/soc-analyst-junior-long-view-systems-elsewhere-9097d92a/?utm_source=github) |
-| Peraton | Unified Capabilities Systems Administrator - Associate (UNIX) | Fort Huachuca, AZ | Dec 2 | [View](https://roleweek.com/job/unified-capabilities-systems-administrator-associate-unix-peraton-elsewhere-e64572de/?utm_source=github) |
 | TekSynap | Junior Network Engineer | Huntsville, AL | Dec 2 | [View](https://roleweek.com/job/junior-network-engineer-teksynap-huntsville-b734c69c/?utm_source=github) |
+| Peraton | Unified Capabilities Systems Administrator - Associate (UNIX) | Fort Huachuca, AZ | Dec 2 | [View](https://roleweek.com/job/unified-capabilities-systems-administrator-associate-unix-peraton-elsewhere-e64572de/?utm_source=github) |
 | Peraton | Unified Capabilities Systems Administrator – Associate (Virtualization) | Fort Huachuca, AZ | Dec 2 | [View](https://roleweek.com/job/unified-capabilities-systems-administrator-associate-peraton-elsewhere-2b1a0c43/?utm_source=github) |
 | GCI | Cloud Network Engineer I | Anchorage, AK | Dec 1 | [View](https://roleweek.com/job/cloud-network-engineer-i-gci-elsewhere-98f0db70/?utm_source=github) |
 | Scout AI | Software Engineer, Agent Harnessing (New Grad, 2027) | Sunnyvale, CA | Dec 1 | [View](https://roleweek.com/job/software-engineer-agent-harnessing-new-grad-2027-scout-ai-san-francisco-bay-area-736d68ad/?utm_source=github) |
@@ -173,17 +179,18 @@ Each **View** link opens the role's page on RoleWeek, which has the employer's A
 | Infleqtion | Associate Machine Learning Engineer | Chicago, IL | Dec 1 | [View](https://roleweek.com/job/associate-machine-learning-engineer-infleqtion-chicago-32bdfb70/?utm_source=github) |
 | PowerSchool Group | Associate Software Engineer | Plano, TX | Dec 1 | [View](https://roleweek.com/job/associate-software-engineer-powerschool-group-dallas-fort-worth-5bab549f/?utm_source=github) |
 | Emerson | Cloud Platform Infrastructure Engineer | Austin, TX | Dec 1 | [View](https://roleweek.com/job/cloud-platform-infrastructure-engineer-emerson-austin-3d21504e/?utm_source=github) |
-| Northrop Grumman | Associate Software Engineer | San Diego, Hollywood | Dec 1 | [View](https://roleweek.com/job/associate-software-engineer-northrop-grumman-elsewhere-b993328d/?utm_source=github) |
+| Northrop Grumman | Associate Software Engineer | Hollywood, MD | Dec 1 | [View](https://roleweek.com/job/associate-software-engineer-northrop-grumman-elsewhere-b993328d/?utm_source=github) |
 | Pfizer | Data Science Associate, Global Commercial Analytics | New York, NY | Dec 1 | [View](https://roleweek.com/job/data-science-associate-global-commercial-analytics-pfizer-new-york-2c861658/?utm_source=github) |
 | Booz Allen | Data Scientist | Langley AFB, Norfolk | Dec 1 | [View](https://roleweek.com/job/data-scientist-booz-allen-elsewhere-4cbd6fbc/?utm_source=github) |
 | Northeastern University | Data Scientist | Boston, MA | Dec 1 | [View](https://roleweek.com/job/data-scientist-northeastern-university-boston-338a0cf4/?utm_source=github) |
+| PayPal | Data Scientist | San Jose, Chicago +2 | Dec 1 | [View](https://roleweek.com/job/data-scientist-paypal-chicago-3427593f/?utm_source=github) |
 | Verkada | Embedded Software Engineer - University Graduate 2027 | San Mateo, CA | Dec 1 | [View](https://roleweek.com/job/embedded-software-engineer-university-graduate-2027-verkada-san-francisco-bay-area-4911ca9c/?utm_source=github) |
 | SpaceX | GNC Software Engineer (Starship) | Starbase, TX | Dec 1 | [View](https://roleweek.com/job/gnc-software-engineer-starship-spacex-elsewhere-8ae92a6c/?utm_source=github) |
 | Peraton | Information Systems Security Officer (ISSO) - Junior | Quantico, VA | Dec 1 | [View](https://roleweek.com/job/information-systems-security-officer-isso-junior-peraton-washington-dc-10c07eba/?utm_source=github) |
 | Niagarawater | IT Developer I - SharePoint/Office 365 | Diamond Bar, CA | Dec 1 | [View](https://roleweek.com/job/it-developer-i-sharepoint-office-365-niagarawater-los-angeles-baf40425/?utm_source=github) |
 | ATB Financial | Junior Data Developer, Enterprise Risk Management | Edmonton, AB | Dec 1 | [View](https://roleweek.com/job/junior-data-developer-enterprise-risk-management-atb-financial-elsewhere-f3513c18/?utm_source=github) |
-| Alstom | Software Designer | Pittsburgh, PA | Dec 1 | [View](https://roleweek.com/job/software-designer-alstom-pittsburgh-cd5f93c3/?utm_source=github) |
 | Emerson | Embedded Software Test Engineer | Shakopee, MN | Dec 1 | [View](https://roleweek.com/job/embedded-software-test-engineer-emerson-minneapolis-c6026610/?utm_source=github) |
+| Alstom | Software Designer | Pittsburgh, PA | Dec 1 | [View](https://roleweek.com/job/software-designer-alstom-pittsburgh-cd5f93c3/?utm_source=github) |
 | Dynamic Planning | Software Developer (Robotic Process Automation) | Honolulu, HI | Dec 1 | [View](https://roleweek.com/job/software-developer-robotic-process-automation-dynamic-planning-elsewhere-c0bc9933/?utm_source=github) |
 | Lockheed Martin | Software Engineer | Littleton, Orlando | Dec 1 | [View](https://roleweek.com/job/software-engineer-lockheed-martin-denver-boulder-480646eb/?utm_source=github) |
 | Affirm | Software Engineer I, Fullstack (Disputes Platform) | US (remote) | Dec 1 | [View](https://roleweek.com/job/software-engineer-i-fullstack-disputes-platform-affirm-remote-fb54b0a7/?utm_source=github) |
@@ -201,56 +208,31 @@ Each **View** link opens the role's page on RoleWeek, which has the employer's A
 | Wachter | Level 1 NOC Engineer - Rotating Shift | MT Laurel, NJ | Dec 1 | [View](https://roleweek.com/job/level-1-noc-engineer-rotating-shift-wachter-philadelphia-fd53eee4/?utm_source=github) |
 | SpaceX | Software Engineer, Ads Product | Palo Alto, CA | Nov 30 | [View](https://roleweek.com/job/software-engineer-ads-product-spacex-san-francisco-bay-area-4b487792/?utm_source=github) |
 | Rocket Lab | HITL Engineer I | Long Beach, CA | Nov 30 | [View](https://roleweek.com/job/hitl-engineer-i-rocket-lab-los-angeles-75a593ad/?utm_source=github) |
-| TQL | AI Platform Specialist | Cincinnati, OH | Nov 30 | [View](https://roleweek.com/job/ai-platform-specialist-tql-elsewhere-93de5ee3/?utm_source=github) |
-| Target | Android Engineer – Mobile Application Platform | Brooklyn Park, MN | Nov 30 | [View](https://roleweek.com/job/android-engineer-mobile-application-platform-target-minneapolis-e1860424/?utm_source=github) |
-| Phi Group | Associate AI Engineer | Lafayette, LA | Nov 30 | [View](https://roleweek.com/job/associate-ai-engineer-phi-group-elsewhere-360b635e/?utm_source=github) |
-| Mayo Clinic | Associate AI/ML Engineer | Rochester, MN | Nov 30 | [View](https://roleweek.com/job/associate-ai-ml-engineer-mayo-clinic-elsewhere-dc408c02/?utm_source=github) |
-| GE Aerospace | Associate Embedded Systems Engineer | Bohemia | Nov 30 | [View](https://roleweek.com/job/associate-embedded-systems-engineer-ge-aerospace-elsewhere-5753ee6e/?utm_source=github) |
-| Litify | Associate Technical Architect (AI Agents) | Most US states (remote) | Nov 30 | [View](https://roleweek.com/job/associate-technical-architect-ai-agents-litify-remote-1d331ff1/?utm_source=github) |
-| Booz Allen | C++ Software Engineer, Junior | Beavercreek, OH | Nov 30 | [View](https://roleweek.com/job/c-plus-plus-software-engineer-junior-booz-allen-dayton-40204560/?utm_source=github) |
-| Graybar | Data Engineer | Corporate-Chesterfield, MO | Nov 30 | [View](https://roleweek.com/job/data-engineer-graybar-elsewhere-f6325315/?utm_source=github) |
 | SpaceX | Software Engineer, Kernels/CUDA (C++) | Seattle, Palo Alto | Nov 30 | [View](https://roleweek.com/job/software-engineer-kernels-cuda-c-plus-plus-spacex-seattle-4a14de6c/?utm_source=github) |
-| DMA | Data Scientist | Fort Wayne, Indianapolis | Nov 30 | [View](https://roleweek.com/job/data-scientist-dma-elsewhere-8852f9c5/?utm_source=github) |
-| PayPal | Data Scientist | San Jose, Chicago +2 | Nov 30 | [View](https://roleweek.com/job/data-scientist-paypal-chicago-3427593f/?utm_source=github) |
-| TQL | Data Quality Engineer | Cincinnati, OH | Nov 30 | [View](https://roleweek.com/job/data-quality-engineer-tql-elsewhere-ecac346e/?utm_source=github) |
-| NVIDIA | Deep Learning Software Engineer, Inference and Model Optimization - New College Grad 2027 | Santa Clara, CA (remote) | Nov 30 | [View](https://roleweek.com/job/deep-learning-software-engineer-inference-and-model-nvidia-san-francisco-bay-area-ca97cfe0/?utm_source=github) |
-| OXY | Full-Stack Software Engineer (University Relations) | Denver, Houston +2 | Nov 30 | [View](https://roleweek.com/job/full-stack-software-engineer-university-relations-oxy-denver-boulder-ac18df8f/?utm_source=github) |
-| Flpoly | Information Security Engineer I | JD Alexander Florida Polytechnic Main | Nov 30 | [View](https://roleweek.com/job/information-security-engineer-i-flpoly-elsewhere-08979c7d/?utm_source=github) |
-| Bland | Internal Platform Engineer | San Francisco | Nov 30 | [View](https://roleweek.com/job/internal-platform-engineer-bland-san-francisco-bay-area-04980b8b/?utm_source=github) |
-| Trinzic | Jr Software Developer | Colorado Springs, CO | Nov 30 | [View](https://roleweek.com/job/jr-software-developer-trinzic-colorado-springs-590eb397/?utm_source=github) |
-| Jabil | Junior Firmware Development Engineer | Ottawa | Nov 30 | [View](https://roleweek.com/job/junior-firmware-development-engineer-jabil-elsewhere-88c18a68/?utm_source=github) |
-| Meyer Distributing | Junior Full Stack Developer | Indianapolis, IN | Nov 30 | [View](https://roleweek.com/job/junior-full-stack-developer-meyer-distributing-elsewhere-80dd1788/?utm_source=github) |
 | SpaceX | Software Engineer, Linux Kernel | Seattle, Palo Alto | Nov 30 | [View](https://roleweek.com/job/software-engineer-linux-kernel-spacex-seattle-e02506b0/?utm_source=github) |
-| Leidos | Junior Software Engineer | Clarksburg, WV | Nov 30 | [View](https://roleweek.com/job/junior-software-engineer-leidos-elsewhere-d007b5c7/?utm_source=github) |
-| Oak Ridge National Laboratory | Postdoctoral Research Associate - Data Science for Advanced Manufacturing | Knoxville, TN | Nov 30 | [View](https://roleweek.com/job/postdoctoral-research-associate-data-science-for-advanced-oak-ridge-national-laboratory-elsewhere-91f1cfd9/?utm_source=github) |
-| Oldcastle BuildingEnvelope | Programmer 1 | Rock Hill, SC | Nov 30 | [View](https://roleweek.com/job/programmer-1-oldcastle-buildingenvelope-charlotte-6b910c0e/?utm_source=github) |
-| TierPoint | Security Engineer I | US (remote) | Nov 30 | [View](https://roleweek.com/job/security-engineer-i-tierpoint-remote-eaa3ed80/?utm_source=github) |
-| ConstructConnect | Software Engineer I - (Full Stack) | Atlanta, GA | Nov 30 | [View](https://roleweek.com/job/software-engineer-i-full-stack-constructconnect-atlanta-72034f6e/?utm_source=github) |
-| General Dynamics Mission Systems | Software Engineer – Junior Level for Cross Domain Solutions | Dedham, MA | Nov 30 | [View](https://roleweek.com/job/software-engineer-junior-level-for-cross-domain-solutions-general-dynamics-mission-systems-boston-c8db67d6/?utm_source=github) |
-| RTX | Software Engineer, DevSecOps Engineer I | Aguadilla, PR | Nov 30 | [View](https://roleweek.com/job/software-engineer-devsecops-engineer-i-hybrid-rtx-elsewhere-62221b6b/?utm_source=github) |
-| Motorola Solutions | Software Test Engineer | Los Angeles, CA | Nov 30 | [View](https://roleweek.com/job/software-test-engineer-motorola-solutions-los-angeles-2a65759b/?utm_source=github) |
-| Merck | Specialist Agentic AI Product Engineer | Rahway, Upper Gwynedd | Nov 30 | [View](https://roleweek.com/job/specialist-agentic-ai-product-engineer-merck-new-york-f9c586a9/?utm_source=github) |
-| Duke | Application Analyst - Cardiology Level 1 or 2 | US state: NC (remote) | Nov 30 | [View](https://roleweek.com/job/application-analyst-cardiology-level-1-or-2-duke-remote-cf0426fb/?utm_source=github) |
 | SpaceX | Software Engineer, Training/Inference (C++) | Seattle, Palo Alto | Nov 30 | [View](https://roleweek.com/job/software-engineer-training-inference-c-plus-plus-spacex-seattle-06c615b5/?utm_source=github) |
-| Capitol View Transitional Care Center | Application Analyst and Developer - Epic Cadence and Referrals | Bloomington, MN | Nov 30 | [View](https://roleweek.com/job/application-analyst-and-developer-epic-cadence-and-referrals-capitol-view-transitional-care-center-minneapolis-9130d88f/?utm_source=github) |
-| Republic Services | DLP Security Analyst | US (remote) | Nov 30 | [View](https://roleweek.com/job/dlp-security-analyst-republic-services-remote-e81dc32c/?utm_source=github) |
-| Entergy | IT Specialist - (ServiceNow Discovery Administrator) | New Orleans, LA | Nov 30 | [View](https://roleweek.com/job/it-specialist-servicenow-discovery-administrator-entergy-elsewhere-942e9f96/?utm_source=github) |
-| SPRCHRGR | Junior Systems Administrator | US (remote) | Nov 30 | [View](https://roleweek.com/job/junior-systems-administrator-sprchrgr-remote-b0da9165/?utm_source=github) |
-| Sonepar | UniVerse Database Administrator | Hamilton, NJ | Nov 30 | [View](https://roleweek.com/job/universe-database-administrator-sonepar-philadelphia-5cdfffca/?utm_source=github) |
 | SpaceX | Field Engineer (Developer Platform), Commercial | San Francisco, New York | Nov 30 | [View](https://roleweek.com/job/field-engineer-developer-platform-commercial-spacex-san-francisco-bay-area-71582eae/?utm_source=github) |
-| RTX | Junior Network Administrator | Tewksbury, MA | Nov 30 | [View](https://roleweek.com/job/junior-network-administrator-onsite-tewksbury-ma-rtx-boston-a0002222/?utm_source=github) |
-| SpaceX | Data Visualization Engineer | Palo Alto, CA | Nov 30 | [View](https://roleweek.com/job/data-visualization-engineer-spacex-san-francisco-bay-area-7af11699/?utm_source=github) |
 | SpaceX | Network Operations Engineer (SpaceXSI/Starlink) | Palo Alto, Memphis | Nov 30 | [View](https://roleweek.com/job/network-operations-engineer-spacexsi-starlink-spacex-san-francisco-bay-area-b79b9ac3/?utm_source=github) |
-| Duke | IT Analyst - Business Application Analyst - Level 1 or 2 | Durham, NC | Nov 30 | [View](https://roleweek.com/job/it-analyst-business-application-analyst-level-1-or-2-duke-raleigh-durham-4f7dd0f5/?utm_source=github) |
-| Perplexity | Member of Technical Staff (Software Engineer, AI Policy and Strategic Initiatives) | San Francisco, Washington | Nov 29 | [View](https://roleweek.com/job/member-of-technical-staff-software-engineer-ai-policy-and-perplexity-san-francisco-bay-area-ebdf97f7/?utm_source=github) |
 
 ## Developer internships
 
-238 internships at 160 employers, newest first. [The same list on RoleWeek](https://roleweek.com/internships/?utm_source=github).
+204 internships at 139 employers, newest first. [The same list on RoleWeek](https://roleweek.com/internships/?utm_source=github).
 
 | Employer | Role | Location | Posted | Link |
 | --- | --- | --- | --- | --- |
+| BMW | Digitalization Software Developer Intern (Summer 2027) | Woodruff | Dec 7 | [View](https://roleweek.com/job/digitalization-software-developer-intern-summer-2027-bmw-elsewhere-e99b4e9d/?utm_source=github) |
+| BMW | IT Infrastructure Engineer Co-Op (Summer 2027) | Greenville, SC | Dec 7 | [View](https://roleweek.com/job/it-infrastructure-engineer-co-op-summer-2027-bmw-elsewhere-4352bc09/?utm_source=github) |
+| BMW | IT Infrastructure Engineer Intern (Summer 2027) | Greenville, SC | Dec 7 | [View](https://roleweek.com/job/it-infrastructure-engineer-intern-summer-2027-bmw-elsewhere-1a689d42/?utm_source=github) |
+| BMW | IT Security Intern (Summer 2027) | Greenville, SC | Dec 7 | [View](https://roleweek.com/job/it-security-intern-summer-2027-bmw-elsewhere-d3e285b3/?utm_source=github) |
+| BMW | IT Software Engineer (Data/AI) Co-Op (Summer 2027) | Greenville, SC | Dec 7 | [View](https://roleweek.com/job/it-software-engineer-data-ai-co-op-summer-2027-bmw-elsewhere-72ba7fe0/?utm_source=github) |
+| BMW | Quality & Data Analytics Co-Op (Summer 2027) | Spartanburg, SC | Dec 7 | [View](https://roleweek.com/job/quality-and-data-analytics-co-op-summer-2027-bmw-elsewhere-0236e7fc/?utm_source=github) |
+| BMW | Software Engineering Co-op (Summer 2027) | Spartanburg, SC | Dec 7 | [View](https://roleweek.com/job/software-engineering-co-op-summer-2027-bmw-elsewhere-b737377c/?utm_source=github) |
 | Rockwell Automation | Co-op, Embedded Software Engineer (Jun - Dec 2027) | Mayfield Heights | Dec 6 | [View](https://roleweek.com/job/co-op-embedded-software-engineer-jun-dec-2027-rockwell-automation-elsewhere-7c8e6e79/?utm_source=github) |
+| Areteir | Cyber Operator Intern | US | Dec 6 | [View](https://roleweek.com/job/cyber-operator-intern-areteir-elsewhere-ee356c73/?utm_source=github) |
+| Solventum | Data Science Intern (Solventum) (Summer 2027) | Eagan, MN | Dec 6 | [View](https://roleweek.com/job/data-science-intern-solventum-summer-2027-solventum-minneapolis-adc7d252/?utm_source=github) |
+| RTX | Engine Diagnostics Analytics and Data Engineer – Intern Summer 2027 - Onsite/Remote | East Hartford, CT (remote) | Dec 6 | [View](https://roleweek.com/job/engine-diagnostics-analytics-and-data-engineer-intern-rtx-remote-0515ff9a/?utm_source=github) |
+| Amgen | Undergrad Intern – CPSO AI-Enabled Staff Allocation (Summer 2027) | US (remote) | Dec 6 | [View](https://roleweek.com/job/undergrad-intern-cpso-ai-enabled-staff-allocation-summer-amgen-remote-40d17b13/?utm_source=github) |
+| RTX | Statistics & Data Analytics Intern - Summer 2027 | East Hartford, CT | Dec 6 | [View](https://roleweek.com/job/statistics-and-data-analytics-intern-summer-2027-rtx-elsewhere-39d7a653/?utm_source=github) |
 | Integration Innovation | Software Engineering Internship | Huntsville, AL | Dec 5 | [View](https://roleweek.com/job/software-engineering-internship-integration-innovation-huntsville-2dfa5e5c/?utm_source=github) |
 | Lam Research | 2027 Summer - Computational Software Engineering Intern - PhD | Waltham, MA | Dec 5 | [View](https://roleweek.com/job/2027-summer-computational-software-engineering-intern-phd-lam-research-boston-d9614a97/?utm_source=github) |
 | Starfish Space | Software Engineering Intern | Tukwila, WA | Dec 5 | [View](https://roleweek.com/job/software-engineering-intern-starfish-space-seattle-60b25520/?utm_source=github) |
@@ -259,6 +241,7 @@ Each **View** link opens the role's page on RoleWeek, which has the employer's A
 | KLA | Materials Science & Data Analytics R&D Intern | Milpitas, CA | Dec 5 | [View](https://roleweek.com/job/materials-science-and-data-analytics-r-and-d-intern-kla-san-francisco-bay-area-7fc4f716/?utm_source=github) |
 | Rescale | Intern - Software Engineer, AI | US (remote) | Dec 4 | [View](https://roleweek.com/job/intern-software-engineer-ai-rescale-remote-be709170/?utm_source=github) |
 | Tactile Medical | Digital Firmware Engineer Intern | Minneapolis, MN | Dec 4 | [View](https://roleweek.com/job/digital-firmware-engineer-intern-tactile-medical-minneapolis-1ad50bdf/?utm_source=github) |
+| Ralliant | Software Engineering Intern (Summer 2027) | Beaverton, OR | Dec 4 | [View](https://roleweek.com/job/software-engineering-intern-summer-2027-ralliant-portland-180b9f4c/?utm_source=github) |
 | DLH | AI & Technology Support Intern | US (remote) | Dec 4 | [View](https://roleweek.com/job/ai-and-technology-support-intern-dlh-remote-c0634ae2/?utm_source=github) |
 | Huawei Technologies Canada | Intern Engineer - Research | Markham, ON | Dec 4 | [View](https://roleweek.com/job/intern-engineer-research-huawei-technologies-canada-toronto-90347aa0/?utm_source=github) |
 | Arete | Science & Software Development Intern | Falls Church, VA | Dec 4 | [View](https://roleweek.com/job/science-and-software-development-intern-arete-washington-dc-c2442ca4/?utm_source=github) |
@@ -267,9 +250,9 @@ Each **View** link opens the role's page on RoleWeek, which has the employer's A
 | NVIDIA | Agentic AI Engineer Intern - Summer 2027 | Santa Clara, CA | Dec 4 | [View](https://roleweek.com/job/agentic-ai-engineer-intern-summer-2027-nvidia-san-francisco-bay-area-0bec19e2/?utm_source=github) |
 | Jonas Software | AI & Research Intern, M&A | Markham, ON | Dec 4 | [View](https://roleweek.com/job/ai-and-research-intern-m-and-a-jonas-software-toronto-30db2635/?utm_source=github) |
 | Diamant | AI Automation Initiatives Intern | Waterloo, WI | Dec 4 | [View](https://roleweek.com/job/ai-automation-initiatives-intern-diamant-elsewhere-31b38030/?utm_source=github) |
+| Tactile Medical | Salesforce Software Engineer Intern | Minneapolis, MN | Dec 4 | [View](https://roleweek.com/job/salesforce-software-engineer-intern-tactile-medical-minneapolis-deca7f73/?utm_source=github) |
 | TerraPower LLC. | AI Developer Intern - Finance | Bellevue, WA | Dec 4 | [View](https://roleweek.com/job/ai-developer-intern-finance-terrapower-llc-seattle-fdf5df55/?utm_source=github) |
 | Baxter | Associate Data Scientist Co-op | Skaneateles, NY | Dec 4 | [View](https://roleweek.com/job/associate-data-scientist-co-op-baxter-elsewhere-967f3cdf/?utm_source=github) |
-| Tactile Medical | Salesforce Software Engineer Intern | Minneapolis, MN | Dec 4 | [View](https://roleweek.com/job/salesforce-software-engineer-intern-tactile-medical-minneapolis-deca7f73/?utm_source=github) |
 | Lindsay | Cybersecurity Intern | Omaha, NE | Dec 4 | [View](https://roleweek.com/job/cybersecurity-intern-lindsay-elsewhere-58df69ea/?utm_source=github) |
 | Electric Power Engineers | Cybersecurity Intern | Austin, TX | Dec 4 | [View](https://roleweek.com/job/cybersecurity-intern-electric-power-engineers-austin-0e3057ea/?utm_source=github) |
 | ProArch | Cybersecurity Intern - Security Consulting | Atlanta, Rochester +1 (remote) | Dec 4 | [View](https://roleweek.com/job/cybersecurity-intern-security-consulting-proarch-atlanta-dd021a8b/?utm_source=github) |
@@ -278,8 +261,8 @@ Each **View** link opens the role's page on RoleWeek, which has the employer's A
 | Honeywell | Data Science Engineer (PhD Coop) | Atlanta, GA | Dec 4 | [View](https://roleweek.com/job/data-science-engineer-phd-coop-honeywell-atlanta-bce39bab/?utm_source=github) |
 | Parsons | Data Science Intern (Summer 2027) | Huntsville, AL | Dec 4 | [View](https://roleweek.com/job/data-science-intern-summer-2027-parsons-huntsville-4fab02fd/?utm_source=github) |
 | Bloom Energy | Data Science Intern, Edge AI / Model Optimization (MS/PhD) | San Jose, CA | Dec 4 | [View](https://roleweek.com/job/data-science-intern-edge-ai-model-optimization-ms-phd-bloom-energy-san-francisco-bay-area-35f89c99/?utm_source=github) |
-| TerraPower LLC. | AI Developer Intern - HR Technology & Workforce Intelligence | Bellevue, WA | Dec 4 | [View](https://roleweek.com/job/ai-developer-intern-hr-technology-and-workforce-intelligence-terrapower-llc-seattle-94e8b80f/?utm_source=github) |
 | Altera | Infrastructure and DevOps Engineer - Intern | Toronto, ON | Dec 4 | [View](https://roleweek.com/job/infrastructure-and-devops-engineer-intern-altera-toronto-29f9d7c9/?utm_source=github) |
+| TerraPower LLC. | AI Developer Intern - HR Technology & Workforce Intelligence | Bellevue, WA | Dec 4 | [View](https://roleweek.com/job/ai-developer-intern-hr-technology-and-workforce-intelligence-terrapower-llc-seattle-94e8b80f/?utm_source=github) |
 | Nabors | Intern - Forward Deployed Engineering | Houston, TX | Dec 4 | [View](https://roleweek.com/job/intern-forward-deployed-engineering-nabors-houston-471f0b9c/?utm_source=github) |
 | Bankatfirst | Intern, Information Security | Cincinnati, OH | Dec 4 | [View](https://roleweek.com/job/intern-information-security-bankatfirst-elsewhere-4e4510eb/?utm_source=github) |
 | Diamant | IT Security Intern | Waterloo, WI | Dec 4 | [View](https://roleweek.com/job/it-security-intern-diamant-elsewhere-36b9a5a8/?utm_source=github) |
@@ -290,15 +273,14 @@ Each **View** link opens the role's page on RoleWeek, which has the employer's A
 | NCR | Software Engineer Intern | Atlanta, GA | Dec 4 | [View](https://roleweek.com/job/software-engineer-intern-ncr-atlanta-422f12c7/?utm_source=github) |
 | Bloom Energy | MLOps Software Engineering Intern (MS/PhD) | San Jose, CA | Dec 4 | [View](https://roleweek.com/job/mlops-software-engineering-intern-ms-phd-bloom-energy-san-francisco-bay-area-6a943b85/?utm_source=github) |
 | OCLC | Software Engineer Summer Intern | Dublin, OH | Dec 4 | [View](https://roleweek.com/job/software-engineer-summer-intern-oclc-columbus-6a49b63c/?utm_source=github) |
+| TerraPower LLC. | Digital Twin Developer Intern | Bellevue, WA | Dec 4 | [View](https://roleweek.com/job/digital-twin-developer-intern-terrapower-llc-seattle-97b7a769/?utm_source=github) |
 | Crane | Software Engineering Intern | Lynnwood, WA | Dec 4 | [View](https://roleweek.com/job/software-engineering-intern-crane-seattle-cf8e2fce/?utm_source=github) |
+| Diamant | Software Delivery Intern | Waterloo, WI | Dec 4 | [View](https://roleweek.com/job/software-delivery-intern-diamant-elsewhere-297797ec/?utm_source=github) |
 | Stryker | Software Test Engineer, Co-op | Burnaby, Canada | Dec 4 | [View](https://roleweek.com/job/software-test-engineer-co-op-stryker-vancouver-019fdc60/?utm_source=github) |
-| The Hartford | Tech & Data Program Summer 2027 - Data Engineer Intern | Chicago, IL | Dec 4 | [View](https://roleweek.com/job/tech-and-data-program-summer-2027-data-engineer-intern-the-hartford-chicago-fc76d95c/?utm_source=github) |
 | Rescale | Intern - HPC Engineer, Services | US (remote) | Dec 4 | [View](https://roleweek.com/job/intern-hpc-engineer-services-rescale-remote-4f6fc4ff/?utm_source=github) |
 | Frost Bank | College Intern - Security Analyst | San Antonio, TX | Dec 4 | [View](https://roleweek.com/job/college-intern-security-analyst-frost-bank-elsewhere-3c342518/?utm_source=github) |
 | CRC | Information Technology Intern | Covenant Living Communities and Services- Skokie, IL | Dec 4 | [View](https://roleweek.com/job/information-technology-intern-crc-chicago-769a761f/?utm_source=github) |
 | Compass Group | Summer Intern - Workforce Systems & Quality Assurance Analyst (Charlotte, NC, Hybrid) | Charlotte, NC | Dec 4 | [View](https://roleweek.com/job/summer-intern-workforce-systems-and-quality-assurance-compass-group-charlotte-d4d46fa2/?utm_source=github) |
-| TerraPower LLC. | Digital Twin Developer Intern | Bellevue, WA | Dec 4 | [View](https://roleweek.com/job/digital-twin-developer-intern-terrapower-llc-seattle-97b7a769/?utm_source=github) |
-| Diamant | Software Delivery Intern | Waterloo, WI | Dec 4 | [View](https://roleweek.com/job/software-delivery-intern-diamant-elsewhere-297797ec/?utm_source=github) |
 | 4ag | Robotics Software Co-op Student (Winter 2027) | Salmon Arm, Canada | Dec 3 | [View](https://roleweek.com/job/robotics-software-co-op-student-winter-2027-4ag-robotics-elsewhere-87499e89/?utm_source=github) |
 | Arkansas Blue Cross | Data Engineer Intern | Little Rock, AR | Dec 3 | [View](https://roleweek.com/job/data-engineer-intern-arkansas-blue-cross-elsewhere-3a3e3a23/?utm_source=github) |
 | Oracle | OCI Intern Conversion - Undergrad Software Engineer Full-Time - Nashville, TN - Summer 2027 | Nashville, TN | Dec 3 | [View](https://roleweek.com/job/oci-intern-conversion-undergrad-software-engineer-full-time-oracle-nashville-d4c9a6aa/?utm_source=github) |
@@ -318,18 +300,18 @@ Each **View** link opens the role's page on RoleWeek, which has the employer's A
 | Cambridge Associates | Data Science & AI Engineer Internship Program | Boston | Dec 3 | [View](https://roleweek.com/job/data-science-and-ai-engineer-internship-program-cambridge-associates-boston-29831aca/?utm_source=github) |
 | Motorola Solutions | Data Scientist Intern (Summer 2027 Internship Program) | Schaumburg, IL | Dec 3 | [View](https://roleweek.com/job/data-scientist-intern-summer-2027-internship-program-motorola-solutions-chicago-0cce4a47/?utm_source=github) |
 | RTX | Intern Summer 2027 - Engineering - Agile Software Development | East Hartford, CT | Dec 3 | [View](https://roleweek.com/job/intern-summer-2027-engineering-agile-software-development-rtx-elsewhere-04d7fe8c/?utm_source=github) |
-| KLA | Internship: Machine Learning / AI Intern: Physics-Informed Modeling of Wafer Shape and Bonding-Induced Overlay | Ann Arbor, MI | Dec 3 | [View](https://roleweek.com/job/internship-machine-learning-ai-intern-physics-informed-kla-detroit-ee602432/?utm_source=github) |
 | Andersons | Data Analytics Intern - Information Services (Summer 2027) | Maumee, OH | Dec 3 | [View](https://roleweek.com/job/data-analytics-intern-information-services-summer-2027-andersons-elsewhere-a3442abf/?utm_source=github) |
+| KLA | Internship: Machine Learning / AI Intern: Physics-Informed Modeling of Wafer Shape and Bonding-Induced Overlay | Ann Arbor, MI | Dec 3 | [View](https://roleweek.com/job/internship-machine-learning-ai-intern-physics-informed-kla-detroit-ee602432/?utm_source=github) |
 | Waters | IT Intern, AI Center of Excellence | US | Dec 3 | [View](https://roleweek.com/job/it-intern-ai-center-of-excellence-waters-elsewhere-2a03430d/?utm_source=github) |
-| Hyundai | Mobile App Validation Intern (Internship - Summer 2027) | Superior Charter Township, MI | Dec 3 | [View](https://roleweek.com/job/mobile-app-validation-intern-internship-summer-2027-hyundai-elsewhere-5933fa40/?utm_source=github) |
 | CARIAD | Contract - Intern Engineer, I VLA Data / No Relocation Assistance, Must Be Able To Start Right Away | Mountain View, CA | Dec 3 | [View](https://roleweek.com/job/contract-intern-engineer-i-vla-data-no-relocation-cariad-san-francisco-bay-area-a9c1a7fe/?utm_source=github) |
+| Hyundai | Mobile App Validation Intern (Internship - Summer 2027) | Superior Charter Township, MI | Dec 3 | [View](https://roleweek.com/job/mobile-app-validation-intern-internship-summer-2027-hyundai-elsewhere-5933fa40/?utm_source=github) |
 | Jabil | Software Engineer Intern (Power Electronics) | St. Petersburg/Tampa, FL | Dec 3 | [View](https://roleweek.com/job/software-engineer-intern-power-electronics-jabil-tampa-d262c7bd/?utm_source=github) |
 | Podium Automation | Software Engineer Intern (Summer 2027) | New York | Dec 3 | [View](https://roleweek.com/job/software-engineer-intern-summer-2027-podium-automation-new-york-887e6f6e/?utm_source=github) |
 | Sonatype | Software Engineer Intern - 2027 Summer | Atlanta, GA | Dec 3 | [View](https://roleweek.com/job/software-engineer-intern-2027-summer-sonatype-atlanta-62fc26ea/?utm_source=github) |
-| Pacific Defense | Software Engineering Intern | Mukilteo, WA | Dec 3 | [View](https://roleweek.com/job/software-engineering-intern-mukilteo-wa-pacific-defense-seattle-d8718bbf/?utm_source=github) |
 | RTX | Part Time Co-op – Software Engineer | Richardson, TX (remote) | Dec 3 | [View](https://roleweek.com/job/part-time-co-op-software-engineer-remote-rtx-dallas-fort-worth-fcf55203/?utm_source=github) |
-| Vertiv | Software Engineering Intern (Summer 2027) | Austin, TX | Dec 3 | [View](https://roleweek.com/job/software-engineering-intern-summer-2027-vertiv-austin-94fae4ec/?utm_source=github) |
 | Andersons | Security Intern - Information Services (Summer 2027) | Maumee, OH | Dec 3 | [View](https://roleweek.com/job/security-intern-information-services-summer-2027-andersons-elsewhere-41ac355a/?utm_source=github) |
+| Pacific Defense | Software Engineering Intern | Mukilteo, WA | Dec 3 | [View](https://roleweek.com/job/software-engineering-intern-mukilteo-wa-pacific-defense-seattle-d8718bbf/?utm_source=github) |
+| Vertiv | Software Engineering Intern (Summer 2027) | Austin, TX | Dec 3 | [View](https://roleweek.com/job/software-engineering-intern-summer-2027-vertiv-austin-94fae4ec/?utm_source=github) |
 | QTS | Summer 2027 Internship: QA Engineer | Irving, TX | Dec 3 | [View](https://roleweek.com/job/summer-2027-internship-qa-engineer-qts-elsewhere-c12bcf1f/?utm_source=github) |
 | DPC | Intern, Telecommunications Engineer | La Crosse, WI | Dec 3 | [View](https://roleweek.com/job/intern-telecommunications-engineer-on-site-la-crosse-wi-dpc-elsewhere-29f3d9d4/?utm_source=github) |
 | Northrop Grumman | 2027 Computer Systems Analyst Intern - Baltimore MD | Linthicum, MD | Dec 3 | [View](https://roleweek.com/job/2027-computer-systems-analyst-intern-baltimore-md-northrop-grumman-washington-dc-66150bd8/?utm_source=github) |
@@ -353,14 +335,15 @@ Each **View** link opens the role's page on RoleWeek, which has the employer's A
 | KLA | Computer Vision / Algorithm Engineering Intern | Milpitas, CA | Dec 2 | [View](https://roleweek.com/job/computer-vision-algorithm-engineering-intern-kla-san-francisco-bay-area-9a736384/?utm_source=github) |
 | Rivian and Volkswagen Group Technologies | Software Engineering Intern - Applications, Infotainment & Mobile (May/June - December 2027) | Palo Alto, Irvine | Dec 2 | [View](https://roleweek.com/job/software-engineering-intern-applications-may-june-december-rivian-and-volkswagen-group-technologies-san-francisco-bay-area-760f935b/?utm_source=github) |
 | Arkansas Blue Cross | Enterprise System Team Developer Intern | Little Rock, AR | Dec 2 | [View](https://roleweek.com/job/enterprise-system-team-developer-intern-arkansas-blue-cross-elsewhere-798d3188/?utm_source=github) |
+| Motorola Solutions | Cyber Security - 2027 Summer Internship (Chicago Hybrid) | Chicago, Schaumburg | Dec 2 | [View](https://roleweek.com/job/cyber-security-2027-summer-internship-chicago-hybrid-motorola-solutions-chicago-9297ea75/?utm_source=github) |
 | General Dynamics Mission Systems | Cybersecurity Defense and Resilience Intern | Scottsdale, AZ (remote) | Dec 2 | [View](https://roleweek.com/job/cybersecurity-defense-and-resilience-intern-general-dynamics-mission-systems-phoenix-cd449078/?utm_source=github) |
 | Ericsson | Cybersecurity Intern | Plano, TX | Dec 2 | [View](https://roleweek.com/job/cybersecurity-intern-ericsson-dallas-fort-worth-932841f4/?utm_source=github) |
-| Capcom USA | Data Science & Business Analytics Intern (Summer: 12-Week) | Remote | Dec 2 | [View](https://roleweek.com/job/data-science-and-business-analytics-intern-summer-12-week-capcom-usa-san-francisco-bay-area-3cd3dc70/?utm_source=github) |
 | Sierra Space | 2027 Summer Internship - IT (Infrastructure, Analytics, AI) | Louisville, Centennial | Dec 2 | [View](https://roleweek.com/job/2027-summer-internship-it-infrastructure-analytics-ai-sierra-space-denver-boulder-84569c0c/?utm_source=github) |
+| Capcom USA | Data Science & Business Analytics Intern (Summer: 12-Week) | Remote | Dec 2 | [View](https://roleweek.com/job/data-science-and-business-analytics-intern-summer-12-week-capcom-usa-san-francisco-bay-area-3cd3dc70/?utm_source=github) |
 | Berkley | Data Science Intern | St. Louis | Dec 2 | [View](https://roleweek.com/job/data-science-intern-berkley-st-louis-158cab17/?utm_source=github) |
 | SRS Distribution | Data Science Intern | McKinney, TX | Dec 2 | [View](https://roleweek.com/job/data-science-intern-srs-distribution-dallas-fort-worth-23cf5fe7/?utm_source=github) |
-| Minitab | DevOps Software Engineering Intern | State College, PA | Dec 2 | [View](https://roleweek.com/job/devops-software-engineering-intern-minitab-elsewhere-0dfea03c/?utm_source=github) |
 | Lockheed Martin | Cyber Security Intern - Summer 2027 | Longmont, Boulder | Dec 2 | [View](https://roleweek.com/job/cyber-security-intern-summer-2027-lockheed-martin-denver-boulder-a2a414c0/?utm_source=github) |
+| Minitab | DevOps Software Engineering Intern | State College, PA | Dec 2 | [View](https://roleweek.com/job/devops-software-engineering-intern-minitab-elsewhere-0dfea03c/?utm_source=github) |
 | Bloomberg | Engineering Intern - AI Enablement | Arlington, VA | Dec 2 | [View](https://roleweek.com/job/engineering-intern-ai-enablement-bloomberg-washington-dc-77ec5fcf/?utm_source=github) |
 | RTX | Engineering Intern Summer 2027 – Agile Software Development | East Hartford, CT | Dec 2 | [View](https://roleweek.com/job/engineering-intern-summer-2027-agile-software-development-rtx-elsewhere-e84e2d16/?utm_source=github) |
 | Diamond Foundry | Front End Engineering Team Intern | Bay Area, CA | Dec 2 | [View](https://roleweek.com/job/front-end-engineering-team-intern-diamond-foundry-san-francisco-bay-area-3362d9ac/?utm_source=github) |
@@ -441,53 +424,6 @@ Each **View** link opens the role's page on RoleWeek, which has the employer's A
 | Waymo | 2027 Summer Intern, PhD, Research, Multimodal LLM | Mountain View, CA | Nov 30 | [View](https://roleweek.com/job/2027-summer-intern-phd-research-multimodal-llm-waymo-san-francisco-bay-area-a05f0c9b/?utm_source=github) |
 | Gusto | Software Engineer Internship (Summer 2027) | San Francisco, New York | Nov 30 | [View](https://roleweek.com/job/software-engineer-internship-summer-2027-gusto-san-francisco-bay-area-a2f36f8b/?utm_source=github) |
 | Arkansas Blue Cross | Federal Employee Program Developer Intern | Little Rock, AR | Nov 30 | [View](https://roleweek.com/job/federal-employee-program-developer-intern-arkansas-blue-cross-elsewhere-ab32d991/?utm_source=github) |
-| Taulia | AI Implementation Support Intern | San Francisco, CA | Nov 30 | [View](https://roleweek.com/job/ai-implementation-support-intern-taulia-san-francisco-bay-area-084865ce/?utm_source=github) |
-| The Aerospace Corporation | 2027 Data Engineer Grad Intern | Colorado Springs, CO | Nov 30 | [View](https://roleweek.com/job/2027-data-engineer-grad-intern-the-aerospace-corporation-colorado-springs-d6107bc2/?utm_source=github) |
-| Ametek | AI & Analytics Intern | Houston, TX | Nov 30 | [View](https://roleweek.com/job/ai-and-analytics-intern-ametek-houston-c2f18d70/?utm_source=github) |
-| Thornton Tomasetti | AI & Computer Vision Intern | New York, NY | Nov 30 | [View](https://roleweek.com/job/ai-and-computer-vision-intern-thornton-tomasetti-new-york-63a9a233/?utm_source=github) |
-| BCM One | AI Automation Intern | Blue Bell, PA (remote) | Nov 30 | [View](https://roleweek.com/job/ai-automation-intern-bcm-one-philadelphia-cbd28be7/?utm_source=github) |
-| KPMG | AI Builder Intern/Co-op, May-August 2027 | Toronto, ON | Nov 30 | [View](https://roleweek.com/job/ai-builder-intern-co-op-may-august-2027-kpmg-toronto-5126c014/?utm_source=github) |
-| Lilly | AI PhD Discovery Data Science Intern | Indianapolis, IN | Nov 30 | [View](https://roleweek.com/job/ai-phd-discovery-data-science-intern-lilly-elsewhere-4022d416/?utm_source=github) |
-| Signet Jewelers | AWS Developer Intern | Akron, OH | Nov 30 | [View](https://roleweek.com/job/aws-developer-intern-signet-jewelers-elsewhere-3c0f328f/?utm_source=github) |
-| Xbox Gaming | Blizzard 2027 Summer Internships - Site Reliability Engineering | Los Angeles | Nov 30 | [View](https://roleweek.com/job/blizzard-2027-summer-internships-site-reliability-xbox-gaming-los-angeles-ba8ac907/?utm_source=github) |
-| NVIDIA | Business Operations Innovation Intern, Software and Services Operations – 2027 | Santa Clara, CA | Nov 30 | [View](https://roleweek.com/job/business-operations-innovation-intern-software-and-services-nvidia-san-francisco-bay-area-38518578/?utm_source=github) |
-| Capital One | Current Master's - Data Science Internship - Summer 2027 | San Francisco, San Jose +6 | Nov 30 | [View](https://roleweek.com/job/current-master-s-data-science-internship-summer-2027-capital-one-san-francisco-bay-area-73fb55d7/?utm_source=github) |
-| Bcbsks | Cyber Security Intern | Topeka | Nov 30 | [View](https://roleweek.com/job/cyber-security-intern-bcbsks-elsewhere-d3db5268/?utm_source=github) |
-| ATT | Cybersecurity Internship | Middletown, Dallas +1 | Nov 30 | [View](https://roleweek.com/job/cybersecurity-internship-att-new-york-a5937d00/?utm_source=github) |
-| GoFundMe | Data Science Intern, Summer 2027 | San Francisco, CA | Nov 30 | [View](https://roleweek.com/job/decision-science-intern-summer-2027-gofundme-san-francisco-bay-area-b3461009/?utm_source=github) |
-| KLA | Engineering AI Analytics for Robotics Intern | Milpitas, CA | Nov 30 | [View](https://roleweek.com/job/engineering-ai-analytics-for-robotics-intern-kla-san-francisco-bay-area-fb9ad2f4/?utm_source=github) |
-| EssilorLuxottica | EyeMed G&A Knowledge Management & AI Readiness Summer 2027 Intern | Mason, OH | Nov 30 | [View](https://roleweek.com/job/eyemed-g-and-a-knowledge-management-and-ai-readiness-summer-essilorluxottica-elsewhere-a53175c5/?utm_source=github) |
-| Trimble | Firmware Engineering Intern | Dayton | Nov 30 | [View](https://roleweek.com/job/firmware-engineering-intern-trimble-dayton-50dcfa04/?utm_source=github) |
-| Lilly | AI PhD Visual Analytics PhD Intern | Indianapolis, IN | Nov 30 | [View](https://roleweek.com/job/ai-phd-visual-analytics-phd-intern-lilly-elsewhere-c171f0ce/?utm_source=github) |
-| Signet Jewelers | Developer Intern | Akron, OH | Nov 30 | [View](https://roleweek.com/job/developer-intern-signet-jewelers-elsewhere-ffe47eaf/?utm_source=github) |
-| Qualcomm | FY27 Intern - Embedded Software Engineering Intern - Canada (16 months) | Markham, ON | Nov 30 | [View](https://roleweek.com/job/fy27-intern-embedded-software-engineering-intern-canada-16-qualcomm-toronto-9f532706/?utm_source=github) |
-| NVIDIA | Developer Relationship Management Intern, NVIDIA DRIVE Automotive – Summer 2027 | Santa Clara, CA | Nov 30 | [View](https://roleweek.com/job/developer-relationship-management-intern-nvidia-drive-nvidia-san-francisco-bay-area-b927f91c/?utm_source=github) |
-| Capital One | Current PhD - Data Science Internship - Summer 2027 | San Francisco, San Jose +6 | Nov 30 | [View](https://roleweek.com/job/current-phd-data-science-internship-summer-2027-capital-one-san-francisco-bay-area-94518165/?utm_source=github) |
-| Bcbsks | Cyber security/IAM intern | Topeka | Nov 30 | [View](https://roleweek.com/job/cyber-security-iam-intern-bcbsks-elsewhere-cd036e07/?utm_source=github) |
-| Lattice | Intern - Product Engineering | Hillsboro, OR | Nov 30 | [View](https://roleweek.com/job/intern-product-engineering-lattice-portland-3dd89155/?utm_source=github) |
-| Honeywell | Intern Software Engineer (Summer 2027) | Des Moines, IA | Nov 30 | [View](https://roleweek.com/job/intern-bachelors-software-engineer-honeywell-elsewhere-1d4dcd1c/?utm_source=github) |
-| DPC | Intern, Software Engineering | La Crosse, WI | Nov 30 | [View](https://roleweek.com/job/intern-software-engineering-dpc-elsewhere-b13f401b/?utm_source=github) |
-| Zoox | PhD Data Scientist Intern \[Summer 2027\] | Foster City, Boston | Nov 30 | [View](https://roleweek.com/job/phd-data-scientist-intern-summer-2027-zoox-san-francisco-bay-area-67e5a517/?utm_source=github) |
-| Snorkel AI | Research Internship — Human AI Systems | San Francisco, CA | Nov 30 | [View](https://roleweek.com/job/research-internship-human-ai-systems-snorkel-ai-san-francisco-bay-area-d10acbef/?utm_source=github) |
-| Toyota Research Institute | Robotics Intern, Mobile Manipulation | Los Altos, CA | Nov 30 | [View](https://roleweek.com/job/robotics-intern-mobile-manipulation-toyota-research-institute-san-francisco-bay-area-d1af72f8/?utm_source=github) |
-| Signet Jewelers | Information Security Intern | Akron, OH | Nov 30 | [View](https://roleweek.com/job/information-security-intern-signet-jewelers-elsewhere-fafe16b4/?utm_source=github) |
-| RaceTrac | Software Development Intern | Atlanta, GA | Nov 30 | [View](https://roleweek.com/job/software-development-intern-racetrac-atlanta-d09e0c7a/?utm_source=github) |
-| RTX | Software Development Intern (Summer 2027) | Tewksbury, MA | Nov 30 | [View](https://roleweek.com/job/software-development-intern-summer-2027-rtx-boston-daccd7c4/?utm_source=github) |
-| Stand Insurance | Software Engineer Intern, Applied Science (Summer 2027) | San Francisco | Nov 30 | [View](https://roleweek.com/job/applied-science-software-engineering-intern-summer-2027-stand-insurance-san-francisco-bay-area-18ea79f8/?utm_source=github) |
-| Netic | Software Engineer, Intern | San Francisco | Nov 30 | [View](https://roleweek.com/job/software-engineer-intern-netic-san-francisco-bay-area-6983169b/?utm_source=github) |
-| Blacksmith | Software Engineering Intern | New York | Nov 30 | [View](https://roleweek.com/job/software-engineering-intern-blacksmith-new-york-fd2040ac/?utm_source=github) |
-| Trimble | Software Engineering Intern | Portsmouth | Nov 30 | [View](https://roleweek.com/job/software-engineering-intern-trimble-portland-15f39eac/?utm_source=github) |
-| Ralliant | Software Engineering Intern (Summer 2027) | Beaverton, OR | Nov 30 | [View](https://roleweek.com/job/software-engineering-intern-summer-2027-ralliant-portland-180b9f4c/?utm_source=github) |
-| KLA | Software Quality Engineering Intern | Milpitas, CA | Nov 30 | [View](https://roleweek.com/job/software-quality-engineering-intern-kla-san-francisco-bay-area-e7a7576f/?utm_source=github) |
-| Snorkel AI | Research Internship — Open Benchmarks Red Team | San Francisco, CA | Nov 30 | [View](https://roleweek.com/job/research-internship-open-benchmarks-red-team-snorkel-ai-san-francisco-bay-area-74fa8626/?utm_source=github) |
-| Texas Instruments | Systems Engineering Intern - Edge AI | Dallas, TX | Nov 30 | [View](https://roleweek.com/job/systems-engineering-intern-edge-ai-texas-instruments-dallas-fort-worth-9473c3a5/?utm_source=github) |
-| TruStage | Information Technology - Technology Compliance Internship (Hybrid - Madison WI) | Madison, WI | Nov 30 | [View](https://roleweek.com/job/information-technology-technology-compliance-internship-trustage-elsewhere-761475cd/?utm_source=github) |
-| Choa | Information Technology Process Improvement Intern (Summer) | Children's Healthcare of Atlanta | Nov 30 | [View](https://roleweek.com/job/information-technology-process-improvement-intern-summer-choa-atlanta-5612fd62/?utm_source=github) |
-| National Information Solutions Cooperative | Intern - Technical Application Analyst (Financials Software, SQL) | Mandan, ND | Nov 30 | [View](https://roleweek.com/job/intern-technical-application-analyst-financials-software-sql-national-information-solutions-elsewhere-80eefde9/?utm_source=github) |
-| Signet Jewelers | IT Analyst Intern - SAP Incentive Management (Akron/Hybrid) | Akron, OH | Nov 30 | [View](https://roleweek.com/job/it-analyst-intern-sap-incentive-management-akron-hybrid-signet-jewelers-elsewhere-71cd476e/?utm_source=github) |
-| Schindler | IT Infrastructure Intern | Morristown, NJ | Nov 30 | [View](https://roleweek.com/job/it-infrastructure-intern-schindler-new-york-9333cb89/?utm_source=github) |
-| IJM | IT Operations Intern - Summer 2027 | Elsewhere in the US & Canada | Nov 30 | [View](https://roleweek.com/job/it-operations-intern-summer-2027-ijm-elsewhere-a0b5f3dd/?utm_source=github) |
-| Ralliant | Software Platform Engineering Intern (Summer 2027) | Beaverton, OR | Nov 30 | [View](https://roleweek.com/job/software-platform-engineering-intern-summer-2027-ralliant-portland-a82b23c9/?utm_source=github) |
 
 ---
 
